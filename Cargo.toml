@@ -1,0 +1,11 @@
+[package]
+name = "libretro-sys"
+version = "0.1.1"
+license = "MIT"
+readme = "README.md"
+description = """
+Raw libretro API bindings for Rust
+"""
+
+[dependencies]
+libc = "0.2"
