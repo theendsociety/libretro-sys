@@ -8,4 +8,4 @@ Raw libretro API bindings for Rust
 """
 
 [dependencies]
-libc = "0.2"
+libc = "=0.2.176"
